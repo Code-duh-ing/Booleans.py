@@ -1,0 +1,6 @@
+""" I am practicing Booleans. This returns true or false values. """
+
+# using print function
+print(20 > 10)
+print(10 == 5)
+print(10 < 9)
